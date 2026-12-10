@@ -10,6 +10,7 @@ WANDS contains 42,994 products, 480 queries, and 233,448 judgment rows. The note
 
 The notebook demonstrates:
 
+- Setting up the search engine: the cluster, point, embedding model, and upload-method decisions, with the payload indexes created before a bulk `upload_collection`.
 - Semantic retrieval using product names and descriptions, with locally generated embeddings.
 - Hard eligibility with simulated stock and a 15 km pickup radius.
 - Boolean free-return bonuses and smooth Gaussian distance bonuses.
